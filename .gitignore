@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.py[cod]
+# Virtual environments
+.venv/
+venv/
+# Editor settings
+.vscode/
+.idea/
+# OS files
+.DS_Store
+Thumbs.db
+# Local env files
+.env
+.env.*
+# Runtime / logs
+*.log
+# Downloaded MediaPipe model assets (auto-fetched)
+assets/models/*.task
+assets/models/*.tflite
